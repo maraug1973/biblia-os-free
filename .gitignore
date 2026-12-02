@@ -1,0 +1,13 @@
+# Arquivos pessoais e backups
+meus_estudos.json
+backup_estudos_biblia.json
+*.bak
+
+# Pacotes compilados (subir apenas na aba Releases do GitHub)
+*.deb
+
+# Cache do Python e sistema
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
